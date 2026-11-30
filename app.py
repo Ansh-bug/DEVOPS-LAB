@@ -1,3 +1,5 @@
+# Automated CI pipeline demonstration
+
 def hello_world():
     return "Hello, DevOps!"
 
